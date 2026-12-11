@@ -43,8 +43,9 @@ export default function VisitStore() {
 
   return (
     <section
+      id="visit-us"
       aria-labelledby="visit-stores-heading"
-      className="w-full bg-bg py-16 text-text transition-colors duration-500 sm:py-12 lg:py-20"
+      className="w-full scroll-mt-20 bg-bg py-16 text-text transition-colors duration-500 sm:scroll-mt-24 sm:py-12 lg:py-20"
     >
       <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
         {/* ——— Introduction ——— */}

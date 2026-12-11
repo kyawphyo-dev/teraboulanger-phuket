@@ -9,7 +9,10 @@ import AnimatedNavLink from "./navigation/AnimatedNavLink";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
-  { href: "/menu", label: "Menu" },
+  { href: "/menu", label: "Our Menu" },
+  { href: "/wholesale", label: "Wholesale"},
+  { href: "/findus", label: "Find Us"},
+  { href: "/whatsnews", label: "What's News"},
   { href: "/about", label: "Our Story" },
   { href: "/contact", label: "Contact" },
 ];
@@ -148,7 +151,7 @@ export default function Navbar() {
           <div className="hidden lg:flex items-center gap-3">
             <ThemeToggle />
             <Link
-              href="/contact"
+              href="/contact#visit-us"
               className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-2.5 text-[14px] font-semibold text-brand-contrast transition-colors duration-200 hover:bg-brand-hover active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
             >
               Visit Us
@@ -238,7 +241,9 @@ export default function Navbar() {
                       >
                         <span
                           className={`text-[17px] font-medium transition-colors duration-200 ${
-                            active ? "text-brand" : "text-text group-hover:text-brand"
+                            active
+                              ? "text-brand"
+                              : "text-text group-hover:text-brand"
                           }`}
                         >
                           {link.label}
@@ -263,7 +268,7 @@ export default function Navbar() {
                 style={{ transitionDelay: isMenuOpen ? "350ms" : "0ms" }}
               >
                 <Link
-                  href="/contact"
+                  href="/contact#visit-us"
                   onClick={() => setIsMenuOpen(false)}
                   className="block w-full rounded-full bg-brand px-6 py-3.5 text-[16px] font-semibold text-center text-brand-contrast transition-colors duration-200 hover:bg-brand-hover active:scale-[0.99] focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
                 >

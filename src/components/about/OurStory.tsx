@@ -63,9 +63,10 @@ export default function OurStory() {
       className="relative isolate scroll-mt-20 overflow-hidden bg-bg py-16 text-text sm:scroll-mt-24 sm:py-20 lg:py-24"
     >
       {/* ——— Phuket Old Town building — decorative architectural watermark ———
-          Absolutely positioned behind the content, aligned to the bottom-right.
-          The section clips it so it can crop softly at the boundary without
-          ever causing horizontal overflow. */}
+          A small, quiet signature behind the content. Its base is lifted by the
+          section's own vertical padding so it sits on the SAME horizon as the
+          photo frame (rather than hanging below it). The section clips it so it
+          can crop softly without ever causing horizontal overflow. */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 overflow-hidden"
@@ -75,9 +76,9 @@ export default function OurStory() {
           alt=""
           width={1194}
           height={1317}
-          sizes="(max-width: 639px) 86vw, (max-width: 1023px) 64vw, 640px"
+          sizes="(max-width: 639px) 46vw, (max-width: 1023px) 34vw, 300px"
           draggable={false}
-          className="absolute -right-[12%] bottom-0 w-[86%] max-w-[480px] select-none opacity-[0.08] sm:w-[62%] sm:max-w-[540px] lg:-right-[4%] lg:bottom-[6%] lg:w-[50%] lg:max-w-[640px] dark:opacity-[0.12]"
+          className="absolute -right-[6%] bottom-16 w-[46%] max-w-[220px] select-none opacity-[0.12] sm:bottom-20 sm:w-[34%] sm:max-w-[260px] lg:-right-[3%] lg:bottom-24 lg:w-[24%] lg:max-w-[300px] dark:opacity-[0.16]"
         />
       </div>
 
