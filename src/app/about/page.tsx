@@ -14,14 +14,6 @@ export const metadata: Metadata = {
     "Discover Tera Boulanger — a French-inspired bakery and café in Phuket Old Town. Learn about our story, craftsmanship, philosophy and the experiences we create.",
 };
 
-/**
- * About & Our Story page.
- *
- * A single editorial experience composed of eight sections, each with a
- * deliberately different layout so the page has visual rhythm rather than a
- * repeating two-column template. All section components live in
- * `@/components/about/`.
- */
 export default function AboutPage() {
   return (
     <div className="flex flex-col min-h-0">
