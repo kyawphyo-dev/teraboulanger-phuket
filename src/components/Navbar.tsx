@@ -10,9 +10,9 @@ import AnimatedNavLink from "./navigation/AnimatedNavLink";
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/menu", label: "Our Menu" },
-  { href: "/wholesale", label: "Wholesale"},
-  { href: "/findus", label: "Find Us"},
-  { href: "/whatsnews", label: "What's News"},
+  { href: "/whatsnews", label: "What's News" },
+  { href: "/findus", label: "Find Us" },
+  { href: "/wholesale", label: "Wholesale" },
   { href: "/about", label: "Our Story" },
   { href: "/contact", label: "Contact" },
 ];
