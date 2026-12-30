@@ -16,7 +16,8 @@ import StaggerItem from "./animations/StaggerItem";
 const CATEGORY_PAGE_ROUTES: Partial<Record<MenuCategory, string>> = {
   Croissant: "/menu/croissants",
   Pastry: "/menu/pastries",
-  Cake: "/menu/cakes",
+  Bread: "/menu/bread",
+  Cookies: "/menu/cookies",
   Beverage: "/menu/beverages",
 };
 
@@ -163,9 +164,13 @@ export default function MenuGrid({ activeCategory }: MenuGridProps) {
         transition={{ duration: MOTION.page.duration, ease: MOTION_EASE }}
       >
         {filteredSections.map((section) => {
-          const items = MENU_CONFIG.items.filter(
+          const allItems = MENU_CONFIG.items.filter(
             (item) => item.category === section.id,
           );
+          // The ALL tab acts as a menu overview: show only the first 3 products
+          // per category. Selecting a specific category shows all of its products.
+          const items =
+            activeCategory === "All" ? allItems.slice(0, 3) : allItems;
           return <MenuSection key={section.id} section={section} items={items} />;
         })}
       </motion.div>

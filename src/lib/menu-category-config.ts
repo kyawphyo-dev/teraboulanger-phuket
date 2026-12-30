@@ -25,13 +25,16 @@ export type MenuCategoryPageConfig = {
   };
 };
 
+/** Single placeholder image for all menu visuals (owner will supply official images). */
+const PLACEHOLDER_IMAGE = "/images/menu/croissant-classic.jpg";
+
 export const CROISSANTS_PAGE_CONFIG: MenuCategoryPageConfig = {
   category: "Croissant",
   hero: {
     title: "Croissants",
     subtitle: "Buttery layers, golden crust.",
     image: {
-      src: "/images/menu/hero/croissants-counter.jpg",
+      src: PLACEHOLDER_IMAGE,
       alt: "Freshly baked croissants arranged along a bakery counter",
     },
   },
@@ -44,7 +47,7 @@ export const CROISSANTS_PAGE_CONFIG: MenuCategoryPageConfig = {
     heading: "Perfect with Coffee",
     description: "Enjoy our croissants with a cup of coffee.",
     image: {
-      src: "/images/partners/demo-restaurant-croissant.jpg",
+      src: PLACEHOLDER_IMAGE,
       alt: "A croissant served beside a cup of coffee",
     },
   },
@@ -56,7 +59,7 @@ export const PASTRIES_PAGE_CONFIG: MenuCategoryPageConfig = {
     title: "Pastries",
     subtitle: "Delicate layers, delightful moments.",
     image: {
-      src: "/images/menu/pastry-berry-danish.jpg",
+      src: PLACEHOLDER_IMAGE,
       alt: "A tray of freshly baked fruit-topped Danish pastries",
     },
   },
@@ -69,33 +72,8 @@ export const PASTRIES_PAGE_CONFIG: MenuCategoryPageConfig = {
     heading: "A Little Moment of Sweetness",
     description: "Discover our delightful selection of freshly baked pastries.",
     image: {
-      src: "/images/menu/pastry-raisin-danish.jpg",
+      src: PLACEHOLDER_IMAGE,
       alt: "Golden raisin Danish pastries on a light linen surface",
-    },
-  },
-};
-
-export const CAKES_PAGE_CONFIG: MenuCategoryPageConfig = {
-  category: "Cake",
-  hero: {
-    title: "Cakes",
-    subtitle: "A little sweetness in every slice.",
-    image: {
-      src: "/images/menu/cake-strawberry-shortcake.jpg",
-      alt: "A slice of strawberry shortcake with fresh berries and cream",
-    },
-  },
-  introduction: {
-    label: "OUR CAKES",
-    heading: "A Slice of Happiness",
-    description: "Elegant cakes for life's sweet moments.",
-  },
-  promotion: {
-    heading: "Celebrate Every Sweet Moment",
-    description: "Beautifully crafted cakes for every occasion.",
-    image: {
-      src: "/images/menu/cake-chocolate.jpg",
-      alt: "A slice of chocolate cake topped with fresh fruit",
     },
   },
 };
@@ -106,7 +84,7 @@ export const BEVERAGES_PAGE_CONFIG: MenuCategoryPageConfig = {
     title: "Beverages",
     subtitle: "The perfect companion to every moment.",
     image: {
-      src: "/images/menu/beverage-iced-americano.jpg",
+      src: PLACEHOLDER_IMAGE,
       alt: "Iced coffee and a latte on a warm wooden cafe table",
     },
   },
@@ -120,8 +98,62 @@ export const BEVERAGES_PAGE_CONFIG: MenuCategoryPageConfig = {
     description:
       "Discover the perfect drink to accompany your favorite treats.",
     image: {
-      src: "/images/menu/beverage-latte.jpg",
+      src: PLACEHOLDER_IMAGE,
       alt: "Freshly prepared latte with delicate latte art",
+    },
+  },
+};
+
+export const BREAD_PAGE_CONFIG: MenuCategoryPageConfig = {
+  category: "Bread",
+  hero: {
+    title: "Breads",
+    subtitle: "Artisan loaves, baked fresh every morning.",
+    image: {
+      src: PLACEHOLDER_IMAGE,
+      alt: "Freshly baked artisan breads",
+    },
+  },
+  introduction: {
+    label: "OUR BREADS",
+    heading: "Daily Baked",
+    description:
+      "Brioche, sourdough and more — baked fresh every morning with care.",
+  },
+  promotion: {
+    heading: "Fresh From the Oven",
+    description:
+      "Enjoy our artisan breads warm, straight from the oven.",
+    image: {
+      src: PLACEHOLDER_IMAGE,
+      alt: "Freshly baked breads on a bakery counter",
+    },
+  },
+};
+
+export const COOKIES_PAGE_CONFIG: MenuCategoryPageConfig = {
+  category: "Cookies",
+  hero: {
+    title: "Cookies",
+    subtitle: "Handcrafted sweet bites for every craving.",
+    image: {
+      src: PLACEHOLDER_IMAGE,
+      alt: "Freshly baked cookies",
+    },
+  },
+  introduction: {
+    label: "OUR COOKIES",
+    heading: "Sweet Bites",
+    description:
+      "Soft cookies, Earl Grey, almond and more — perfect with a cup of coffee.",
+  },
+  promotion: {
+    heading: "Pair With Coffee",
+    description:
+      "Our cookies are the perfect companion to your favorite drink.",
+    image: {
+      src: PLACEHOLDER_IMAGE,
+      alt: "Cookies served with coffee",
     },
   },
 };
